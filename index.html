@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Берёзки · 1 этаж в 3D</title>
+<title>Берёзки · дом в 3D</title>
 <style>
   :root{ --bg:#f4f2ed; --card:#fffdf9; --ink:#2a2723; --muted:#6f685e; --line:rgba(42,39,35,.14); --accent:#0f6b4b; --accent-ink:#fff; }
   @media (prefers-color-scheme: dark){ :root{ --bg:#1c1b19; --card:#26241f; --ink:#f1ede4; --muted:#a9a195; --line:rgba(241,237,228,.16); --accent:#3fb489; --accent-ink:#0d1f18; } }
@@ -19,7 +19,8 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
   .card p{color:var(--muted);font-size:15px}
   .card ul{margin:0 0 16px;padding-left:18px;color:var(--muted);font-size:15px}
-  .btn{margin-top:auto;display:inline-block;text-align:center;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 16px;border-radius:10px}
+  .btns{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .btn{display:block;text-align:center;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 16px;border-radius:10px}
   .btn:hover{filter:brightness(1.08)}
   figure{margin:0}
   figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
@@ -29,35 +30,40 @@
 </head>
 <body>
 <main>
-  <h1>Берёзки · 1 этаж в 3D</h1>
-  <p class="lead">Две интерактивные модели первого этажа по дизайн-проекту и шесть вариантов росписи стены со скрытыми дверями. Роспись переключается прямо в модели.</p>
+  <h1>Берёзки · дом в 3D</h1>
+  <p class="lead">Первый и второй этаж по дизайн-проекту в двух независимых моделях. На первом этаже — шесть вариантов росписи стены со скрытыми дверями, они переключаются прямо в модели.</p>
 
   <div class="grid">
     <div class="card">
       <h2>Модель Claude</h2>
-      <p>Лёгкая, с вечерним светом и подписями помещений.</p>
+      <p>Лёгкая, с вечерним светом и подписями помещений. Роспись на первом этаже:</p>
       <ul>
         <li>Роща — берёзы во всю стену</li>
         <li>Холмы — цветные гряды и солнце</li>
         <li>Мелодия — нотный стан вдоль лестницы</li>
       </ul>
-      <a class="btn" href="claude/index.html?view=mural">Открыть модель</a>
+      <div class="btns"><a class="btn" href="claude/index.html?view=mural">1 этаж</a><a class="btn" href="claude/etazh2.html">2 этаж</a></div>
     </div>
     <div class="card">
       <h2>Модель Codex</h2>
-      <p>Фототекстуры материалов, ракурс как на визуализации проекта.</p>
+      <p>Фототекстуры материалов, ракурсы как на визуализациях проекта. Роспись на первом этаже:</p>
       <ul>
         <li>Тихая заводь — цапля, берёзы, солнце</li>
         <li>Лесная почта — лиса несёт зайцу письмо</li>
         <li>Латунное рондо — дуги, веер, клавиши</li>
       </ul>
-      <a class="btn" href="codex/index.html">Открыть модель</a>
+      <div class="btns"><a class="btn" href="codex/index.html">1 этаж</a><a class="btn" href="codex/etazh2.html">2 этаж</a></div>
     </div>
   </div>
 
   <figure>
     <a href="сравнение/10_роспись_шесть_вариантов.jpg"><img src="сравнение/10_роспись_шесть_вариантов.jpg" alt="Шесть вариантов росписи стены: слева три от Claude, справа три от Codex" loading="lazy"></a>
     <figcaption>Все шесть вариантов на одном листе. Нажмите, чтобы открыть крупно.</figcaption>
+  </figure>
+
+  <figure style="margin-top:24px">
+    <a href="сравнение/11_второй_этаж_две_модели.jpg"><img src="сравнение/11_второй_этаж_две_модели.jpg" alt="Второй этаж: слева шесть видов модели Claude, справа те же виды модели Codex" loading="lazy"></a>
+    <figcaption>Второй этаж в двух моделях: спальня, гардеробная, кабинет (детская), санузел, коридор. Нажмите, чтобы открыть крупно.</figcaption>
   </figure>
 
   <p class="how">В модели: тяните — вращение, колесо или щипок — масштаб. Роспись выбирается переключателем «Роспись» (в модели Claude — вверху справа, в модели Codex — в боковой панели).</p>
