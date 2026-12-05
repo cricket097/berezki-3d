@@ -1,0 +1,15 @@
+# На сайт идут только модели, обложка и общий лист; остальное остаётся на диске
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/claude/
+!/codex/
+!/сравнение/
+/claude/*
+!/claude/index.html
+/codex/*
+!/codex/index.html
+/сравнение/*
+!/сравнение/10_роспись_шесть_вариантов.jpg
+.DS_Store

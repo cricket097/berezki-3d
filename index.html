@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Берёзки · 1 этаж в 3D</title>
+<style>
+  :root{ --bg:#f4f2ed; --card:#fffdf9; --ink:#2a2723; --muted:#6f685e; --line:rgba(42,39,35,.14); --accent:#0f6b4b; --accent-ink:#fff; }
+  @media (prefers-color-scheme: dark){ :root{ --bg:#1c1b19; --card:#26241f; --ink:#f1ede4; --muted:#a9a195; --line:rgba(241,237,228,.16); --accent:#3fb489; --accent-ink:#0d1f18; } }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  main{max-width:1040px;margin:0 auto;padding:32px 16px 56px}
+  h1{font-size:28px;line-height:1.2;margin:0 0 6px}
+  h2{font-size:19px;margin:0 0 6px}
+  p{margin:0 0 12px}
+  .lead{color:var(--muted);margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:28px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+  .card p{color:var(--muted);font-size:15px}
+  .card ul{margin:0 0 16px;padding-left:18px;color:var(--muted);font-size:15px}
+  .btn{margin-top:auto;display:inline-block;text-align:center;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 16px;border-radius:10px}
+  .btn:hover{filter:brightness(1.08)}
+  figure{margin:0}
+  figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+  figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+  .how{color:var(--muted);font-size:14px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Берёзки · 1 этаж в 3D</h1>
+  <p class="lead">Две интерактивные модели первого этажа по дизайн-проекту и шесть вариантов росписи стены со скрытыми дверями. Роспись переключается прямо в модели.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Модель Claude</h2>
+      <p>Лёгкая, с вечерним светом и подписями помещений.</p>
+      <ul>
+        <li>Роща — берёзы во всю стену</li>
+        <li>Холмы — цветные гряды и солнце</li>
+        <li>Мелодия — нотный стан вдоль лестницы</li>
+      </ul>
+      <a class="btn" href="claude/index.html?view=mural">Открыть модель</a>
+    </div>
+    <div class="card">
+      <h2>Модель Codex</h2>
+      <p>Фототекстуры материалов, ракурс как на визуализации проекта.</p>
+      <ul>
+        <li>Тихая заводь — цапля, берёзы, солнце</li>
+        <li>Лесная почта — лиса несёт зайцу письмо</li>
+        <li>Латунное рондо — дуги, веер, клавиши</li>
+      </ul>
+      <a class="btn" href="codex/index.html">Открыть модель</a>
+    </div>
+  </div>
+
+  <figure>
+    <a href="сравнение/10_роспись_шесть_вариантов.jpg"><img src="сравнение/10_роспись_шесть_вариантов.jpg" alt="Шесть вариантов росписи стены: слева три от Claude, справа три от Codex" loading="lazy"></a>
+    <figcaption>Все шесть вариантов на одном листе. Нажмите, чтобы открыть крупно.</figcaption>
+  </figure>
+
+  <p class="how">В модели: тяните — вращение, колесо или щипок — масштаб. Роспись выбирается переключателем «Роспись» (в модели Claude — вверху справа, в модели Codex — в боковой панели).</p>
+</main>
+</body>
+</html>
